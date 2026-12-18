@@ -74,7 +74,24 @@ img.emoji {
 
         <div class="container">
 
-						<div id="post-303" class="post-303 post type-post status-publish format-standard hentry category-uncategorized" class="post">
+						<div id="post-321" class="post-321 post type-post status-publish format-standard hentry category-uncategorized" class="post">
+	<div class="entry-meta">
+	<div class="entry_author_image"><img src="../../wp-content/authors/aaronshekey-10.png"  alt="Aaron Shekey" /></div>
+	<span class="author">By Aaron Shekey</span>
+	<span class="entry-date">on <abbr class="published" title="2015-01-15T00:05:11-0600">January 15, 2015</abbr></span>
+	</div>
+	<h2 class="entry-title"><a href="../../humslider/" title="Read HUMSlider" rel="bookmark">HUMSlider</a></h2>
+	<div class="entry-content">
+<p><iframe loading="lazy" src="https://ghbtns.com/github-btn.html?user=justhum&amp;repo=HUMSlider&amp;type=star&amp;count=true&amp;size=large" frameborder="0" scrolling="0" width="160px" height="30px"></iframe></p>
+<p>There&#8217;s no way Hum would ever have been built without the <a href="https://github.com/steipete/PSPDFTextView">heavy</a> <a href="https://github.com/bvogelzang/SevenSwitch">lifting</a> of <a href="https://github.com/Spaceman-Labs/SMPageControl">incredibly</a> <a href="https://github.com/AFNetworking/AFNetworking">kind</a> <a href="https://github.com/BoltsFramework/Bolts-iOS">strangers</a>. We&#8217;ve borrowed all sorts of controls, and now, we can finally give one back.</p>
+<p>We&#8217;ve open sourced our mood sliders. We&#8217;re calling the control <a href="https://github.com/justhum/HUMSlider">HUMSlider</a>. It allows you to add some ticks to the standard iOS slider so there&#8217;s actually some context.</p>
+<p><div id="attachment_322" style="width: 330px" class="wp-caption aligncenter"><img aria-describedby="caption-attachment-322" class="size-full wp-image-322" src="../../wp-content/uploads/2015/01/slider_in_action.gif" alt="The slider in action" width="320" /><p id="caption-attachment-322" class="wp-caption-text">The slider in action</p></div></p>
+<p>Technically, we&#8217;re storing sad / happy as a value between 1 and 100. Obviously, no one would never categorize a song as being &#8220;59 happy&#8221; or even think like that, but that&#8217;s what our control does under the hood.</p>
+<p>Instead, we wanted something a little more fuzzy. We wanted users to be able to tell, generally, where their slider value ended up. Simply showing ticks on the slider was a bit noisy, so I whipped up a quick prototype of the ticks appearing only when the slider was touched. We also added the additional affordance of the images changing color as the control approached it. Between the ticks only being shown when they&#8217;re needed, and the additional color affordance, I&#8217;m really proud of our results. Ellen&#8217;s wrapped it up into clean, reusable code. Today we&#8217;ve made our repo public.</p>
+<p>Check out <a href="https://github.com/justhum/HUMSlider">HUMSlider on Github</a>. Help us file some issues, and <em>definitely</em> email us if you end up using it in your app.</p>
+<p>Enjoy!</p>
+<p>Oh. Just one word. <a href="https://www.youtube.com/watch?v=9ZL27Aiw9_I">BACKSLIDER</a>.</p>
+</div></div> 					<div id="post-303" class="post-303 post type-post status-publish format-standard hentry category-uncategorized" class="post">
 	<div class="entry-meta">
 	<div class="entry_author_image"><img src="../../wp-content/authors/aaronshekey-10.png"  alt="Aaron Shekey" /></div>
 	<span class="author">By Aaron Shekey</span>
@@ -247,22 +264,6 @@ In the meantime we&#8217;ve had a few crashers pop up and we&#8217;re doing our 
 <p>If you get stuck we&#8217;ve added a help section. You can call (for real, it&#8217;s just my phone number), email, or tweet at us. If you&#8217;re ever having a problem we want to hear about it. It&#8217;s the only way we can improve Hum.</p>
 <p>We&#8217;ve also added a translation in Portuguese. If something doesn&#8217;t look right there let us know. Same goes for our Swedish translation.</p>
 <p>As always, have a look at the detailed <a href="../../../releases/" title="Release Notes">release notes</a>. We&#8217;ll keep chasing those crashers and getting Hum to be as stable as possible. Look for a 1.0.5 very soon.</p>
-</div></div> 					<div id="post-215" class="post-215 post type-post status-publish format-standard hentry category-uncategorized" class="post">
-	<div class="entry-meta">
-	<div class="entry_author_image"><img src="../../wp-content/authors/aaronshekey-10.png"  alt="Aaron Shekey" /></div>
-	<span class="author">By Aaron Shekey</span>
-	<span class="entry-date">on <abbr class="published" title="2014-02-27T15:48:19-0600">February 27, 2014</abbr></span>
-	</div>
-	<h2 class="entry-title"><a href="../../1-0-3-released/" title="Read 1.0.3 Released" rel="bookmark">1.0.3 Released</a></h2>
-	<div class="entry-content">
-<p>As far as minor updates goes, this one is pretty significant. We added a few little usability improvements that really add up. On top of that, we fixed a bunch of little bugs that you can always find detailed on our <a href="../../../releases/">releases</a> page.</p>
-<p>We got rid of the confirm / dismiss screen every time you record something. Now it just accepts the recording automatically. Our initial assumption was that if you blew a chord, it&#8217;d get you into a new recording quicker. We ended up creating a barrier to capturing ideas by doing so, so we stripped it. We&#8217;d rather any friction in our app to be during deletion, not creation.</p>
-<p>Sliders now have tick marks that allow you to be a little more precise. It gives you some context for sliding. This control is something we&#8217;d like to open source, so keep your eyes open for something like that after we add our Dropbox support.</p>
-<div id="attachment_216" style="width: 410px" class="wp-caption aligncenter"><a href="http://http//dribbble.com/shots/1424689-Ticks-React"><img aria-describedby="caption-attachment-216" class="size-full wp-image-216" alt="Slider Ticks" src="../../wp-content/uploads/2014/02/ticks_react.gif" width="400" /></a><p id="caption-attachment-216" class="wp-caption-text">Looks good, right?</p></div>
-<p>Thanks to <a href="http://petersteinberger.com" target="_blank">Peter Steinberger</a> and his wonderful <a href="https://github.com/steipete/PSPDFTextView" target="_blank">PSPDFTextView</a> library, we&#8217;ve improved our Lyrics &amp; Notes fields. Your text cursor will no longer be hidden underneath the keyboard if you&#8217;re at the last line of your lyrics or notes.</p>
-<p>You&#8217;ll also notice that the lyrics field is now called &#8220;Title &amp; Lyrics&#8221;. A surprising (to us, anyway) amount of users weren&#8217;t discovering that the first line you typed in the lyrics field became the title of your Hum. Again, in regards to friction, we don&#8217;t want to have to show any dialogs like &#8220;Give your Hum a title&#8221;. It&#8217;d only get in the way of capturing an idea. We really think this is the best way to title something. Just write. Hopefully this will help our users discover that.</p>
-<p>Oh, and to all our Swedish users, who we were shocked were so many, we&#8217;ve added a translation for you. If you&#8217;re a multilingual musician and want to help translate Hum, please email me!</p>
-<p>For all those users that are running iOS7.1 betas, pay close attention to these updates. We don&#8217;t officially support beta operating systems, but have a gander. Some annoyances should now be fixed for you.</p>
 </div></div> 			<div id="nav-below" class="navigation">
 <div class="nav-next"><a href="../../" ><span class="meta-nav">&larr;</span> Newer Articles</a></div>
 <div class="nav-previous"><a href="../3/" >Older Articles <span class="meta-nav">&rarr;</span></a></div>
