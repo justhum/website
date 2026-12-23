@@ -338,6 +338,9 @@ h4 {
     .navigation {
         display: none;
     }
+    .hero .wrapper {
+        height: auto;
+    }
 }
 .hero h2 {
     margin-bottom: 1em;
