@@ -468,28 +468,6 @@ h1.logo {
 .footer {
     padding-bottom: 2em;
 }
-.footer .social {
-    margin-top: 3em;
-    margin-bottom: 1em;
-}
-.footer .social li {
-    display: inline-block;
-    margin: 0 3px;
-}
-.footer .social a {
-    display: block;
-    width: 26px;
-    height: 0;
-    padding-top: 26px;
-    overflow: hidden;
-}
-.footer .social a.twitter-btn {
-    background: url(../img/twitter-btn.png) no-repeat;
-    background-size: 100%;
-}
-.footer .social a.twitter-btn:hover {
-    background-position: 0 -26px;
-}
 .credit {
     font-size: 0.6875em;
     line-height: 1.3em;
