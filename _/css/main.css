@@ -906,3 +906,20 @@ button.mfp-close:hover {
     line-height: 1.5em;
     color: #969696;
 }
+
+/* The signup form uses reCAPTCHA. Its floating badge is hidden, so
+   .recaptcha-note shows the notice Google requires in its place. */
+.grecaptcha-badge {
+    visibility: hidden;
+}
+.recaptcha-note {
+    width: 80%;
+    max-width: 450px;
+    margin: 0 auto 1em;
+    font-size: 0.6875em;
+    line-height: 1.3em;
+    opacity: 0.7;
+}
+.recaptcha-note a {
+    text-decoration: underline;
+}
