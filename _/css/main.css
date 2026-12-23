@@ -413,8 +413,18 @@ h1.logo {
     overflow: hidden;
     padding-bottom: 0;
 }
-.features img {
+/* Every feature icon sits in a box as tall as the original 53px icons,
+   centered vertically, so icons of different heights line up across a row. */
+.feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 53px;
     margin-bottom: 0.8em;
+}
+.feature-icon img,
+.feature-icon svg {
+    flex: none;
 }
 .features .wrapper {
     margin: 0 auto;
@@ -866,6 +876,10 @@ button.mfp-close:hover {
 }
 .sync img {
     box-shadow: none;
+}
+.premium {
+    /* The last row of features already adds its bottom margin, as in .features. */
+    padding-bottom: 0;
 }
 .premium-title {
     margin-bottom: 0.2em;
