@@ -1,11 +1,8 @@
 {
   "name": "hum-website",
   "private": true,
-  "description": "Serves justhum.com locally: npm install, then npm start",
+  "description": "Serves justhum.com locally and reloads on changes: npm start",
   "scripts": {
-    "start": "http-server . -a localhost -c-1"
-  },
-  "devDependencies": {
-    "http-server": "^14.1.1"
+    "start": "node serve.js"
   }
 }
